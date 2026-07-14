@@ -1,0 +1,7 @@
+CLEANING ACCURACY SUMMARY
+========================================
+Auto-cleaned: 99.8%
+Needs manual review: 0.2%
+Total issues flagged: 110
+
+See 'flagged_issues.csv' for exact row/column locations of manual review items.

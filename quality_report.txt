@@ -1,0 +1,7 @@
+DATA QUALITY REPORT
+========================================
+Rows before cleaning: 1470
+Rows after cleaning: 1470
+Duplicates removed: 0
+
+Missing values found (before cleaning):
